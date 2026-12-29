@@ -1,0 +1,209 @@
+{
+  "tool": "DRUMP WEB INSPECTOR",
+  "version": "3.4",
+  "target": {
+    "url": "http://127.0.0.1:3000/",
+    "scheme": "http",
+    "host": "127.0.0.1",
+    "port": 3000,
+    "ips": [
+      "127.0.0.1"
+    ],
+    "network_scope": "local/private"
+  },
+  "tls": {
+    "status": "not_applicable",
+    "note": "HTTP connection without TLS."
+  },
+  "crawl": {
+    "pages_visited": 1,
+    "max_pages": 10,
+    "max_depth": 2,
+    "errors": [],
+    "pages": [
+      {
+        "url": "http://127.0.0.1:3000/",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes_read": 1515,
+        "body_truncated": false,
+        "title": "Yohan Hack | Login Lab",
+        "meta": [
+          {
+            "name": "",
+            "content": ""
+          },
+          {
+            "name": "viewport",
+            "content": "width=device-width, initial-scale=1"
+          }
+        ],
+        "headers": {
+          "X-Powered-By": "Express",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=0",
+          "Last-Modified": "Sun, 20 Dec 2026 11:16:36 GMT",
+          "ETag": "W/\"5eb-1a2932af9f4\"",
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "1515",
+          "Date": "Mon, 28 Dec 2026 09:58:03 GMT",
+          "Connection": "close"
+        },
+        "technologies": [
+          {
+            "name": "Express",
+            "version": null,
+            "confidence": "high",
+            "evidence": " Express",
+            "basis": "HTTP response header"
+          }
+        ],
+        "security_headers": [
+          {
+            "header": "Strict-Transport-Security",
+            "label": "HSTS",
+            "present": false
+          },
+          {
+            "header": "Content-Security-Policy",
+            "label": "CSP",
+            "present": false
+          },
+          {
+            "header": "X-Content-Type-Options",
+            "label": "MIME sniffing protection",
+            "present": false
+          },
+          {
+            "header": "X-Frame-Options",
+            "label": "Clickjacking protection",
+            "present": false
+          },
+          {
+            "header": "Referrer-Policy",
+            "label": "Referrer policy",
+            "present": false
+          },
+          {
+            "header": "Permissions-Policy",
+            "label": "Permissions policy",
+            "present": false
+          }
+        ],
+        "cookies": [],
+        "forms": [
+          {
+            "id": "loginForm",
+            "class": "",
+            "method": "GET",
+            "action": "",
+            "enctype": "application/x-www-form-urlencoded",
+            "fields": [
+              {
+                "tag": "input",
+                "id": "",
+                "name": "username",
+                "type": "text",
+                "required": true,
+                "placeholder": "",
+                "maxlength": "",
+                "autocomplete": "",
+                "pattern": ""
+              },
+              {
+                "tag": "input",
+                "id": "",
+                "name": "password",
+                "type": "password",
+                "required": true,
+                "placeholder": "Mot de passe",
+                "maxlength": "",
+                "autocomplete": "",
+                "pattern": ""
+              },
+              {
+                "tag": "button",
+                "id": "",
+                "name": "",
+                "type": "submit",
+                "required": false,
+                "placeholder": "",
+                "maxlength": "",
+                "autocomplete": "",
+                "pattern": ""
+              }
+            ],
+            "action_resolved": "http://127.0.0.1:3000/"
+          }
+        ],
+        "links": [],
+        "scripts": [],
+        "stylesheets": [
+          "http://127.0.0.1:3000/style.css"
+        ],
+        "images": [],
+        "route_hints": [
+          "/login"
+        ],
+        "findings": [
+          {
+            "type": "configuration_observation",
+            "title": "Header Content-Security-Policy non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header Content-Security-Policy is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header X-Content-Type-Options non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header X-Content-Type-Options is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header X-Frame-Options non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header X-Frame-Options is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header Referrer-Policy non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header Referrer-Policy is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header Permissions-Policy non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header Permissions-Policy is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "sensitive_get_form",
+            "form_id": "loginForm",
+            "title": "Sensitive field in a GET form",
+            "severity": "warning",
+            "confidence": "high",
+            "evidence": "Un formulaire GET contient un champ sensible. Les valeurs soumises peuvent apparaître dans l'URL.",
+            "recommendation": "Utiliser POST et HTTPS pour transmettre les identifiants."
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "pages": 1,
+    "forms": 1,
+    "scripts": 0,
+    "links": 0,
+    "findings": 6
+  }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DRUMP Web Inspector Report</title>
+<style>
+:root{color-scheme:dark}
+body{font:15px system-ui;background:#10131b;color:#e8edf5;margin:0;padding:24px}
+main{max-width:1100px;margin:auto}
+h1{color:#ff4b55}
+h2{color:#b77aff}
+small{color:#9ba7b8}
+.panel{background:#191f2b;border:1px solid #30394a;
+border-radius:12px;padding:18px;margin:16px 0}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:11px;border-bottom:1px solid #30394a;
+overflow-wrap:anywhere}
+th{color:#55d9ee}
+</style>
+</head>
+<body>
+<main>
+<h1>DRUMP WEB INSPECTOR v3.0</h1>
+<small>Created by Yohan Hack — rapport passif</small>
+
+<div class="panel">
+<h2>Résumé</h2>
+<pre>{
+  &quot;pages&quot;: 1,
+  &quot;forms&quot;: 1,
+  &quot;scripts&quot;: 0,
+  &quot;links&quot;: 0,
+  &quot;findings&quot;: 6
+}</pre>
+</div>
+
+<div class="panel">
+<h2>Pages analysées</h2>
+<table>
+<thead>
+<tr>
+<th>URL</th><th>HTTP</th><th>Titre</th><th>Technologies</th>
+</tr>
+</thead>
+<tbody><tr><td>http://127.0.0.1:3000/</td><td>200</td><td>Yohan Hack | Login Lab</td><td>Express</td></tr></tbody>
+</table>
+</div>
+
+<div class="panel">
+<h2>Informations cible</h2>
+<pre>{
+  &quot;url&quot;: &quot;http://127.0.0.1:3000/&quot;,
+  &quot;scheme&quot;: &quot;http&quot;,
+  &quot;host&quot;: &quot;127.0.0.1&quot;,
+  &quot;port&quot;: 3000,
+  &quot;ips&quot;: [
+    &quot;127.0.0.1&quot;
+  ],
+  &quot;network_scope&quot;: &quot;local/private&quot;
+}</pre>
+</div>
+
+<div class="panel">
+<h2>TLS</h2>
+<pre>{
+  &quot;status&quot;: &quot;not_applicable&quot;,
+  &quot;note&quot;: &quot;Connexion HTTP sans TLS.&quot;
+}</pre>
+</div>
+
+</main>
+</body>
+</html>

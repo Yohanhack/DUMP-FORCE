@@ -1,0 +1,163 @@
+DRUMP WEB INSPECTOR v3.0
+Created by: Yohan Hack
+Generated: 2026-12-28T16:50:44.839910+00:00
+====================================================================
+TARGET
+{
+  "url": "http://0.0.0.0:8000/",
+  "scheme": "http",
+  "host": "0.0.0.0",
+  "port": 8000,
+  "ips": [
+    "0.0.0.0"
+  ],
+  "network_scope": "local/private"
+}
+
+TLS
+{
+  "status": "not_applicable",
+  "note": "HTTP connection without TLS."
+}
+
+SUMMARY
+{
+  "pages": 1,
+  "forms": 1,
+  "scripts": 0,
+  "links": 0,
+  "findings": 5
+}
+
+PAGES
+
+--------------------------------------------------------------------
+URL: http://0.0.0.0:8000/index.html
+STATUS: 200
+TITLE: MBK - Connexion WiFi
+TECHNOLOGIES:
+[]
+FORMS:
+[
+  {
+    "id": "",
+    "class": "",
+    "method": "POST",
+    "action": "index.php",
+    "enctype": "application/x-www-form-urlencoded",
+    "fields": [
+      {
+        "tag": "input",
+        "id": "",
+        "name": "code",
+        "type": "text",
+        "required": true,
+        "placeholder": "CODE TEMPS",
+        "maxlength": "",
+        "autocomplete": "off",
+        "pattern": ""
+      },
+      {
+        "tag": "button",
+        "id": "",
+        "name": "",
+        "type": "submit",
+        "required": false,
+        "placeholder": "",
+        "maxlength": "",
+        "autocomplete": "",
+        "pattern": ""
+      }
+    ],
+    "action_resolved": "http://0.0.0.0:8000/index.php"
+  }
+]
+SECURITY HEADERS:
+[
+  {
+    "header": "Strict-Transport-Security",
+    "label": "HSTS",
+    "present": false
+  },
+  {
+    "header": "Content-Security-Policy",
+    "label": "CSP",
+    "present": false
+  },
+  {
+    "header": "X-Content-Type-Options",
+    "label": "MIME sniffing protection",
+    "present": false
+  },
+  {
+    "header": "X-Frame-Options",
+    "label": "Clickjacking protection",
+    "present": false
+  },
+  {
+    "header": "Referrer-Policy",
+    "label": "Referrer policy",
+    "present": false
+  },
+  {
+    "header": "Permissions-Policy",
+    "label": "Permissions policy",
+    "present": false
+  }
+]
+COOKIES:
+[]
+FINDINGS:
+[
+  {
+    "type": "configuration_observation",
+    "title": "Header Content-Security-Policy non observé",
+    "severity": "info",
+    "confidence": "high",
+    "evidence": "Header Content-Security-Policy is absent from this response.",
+    "recommendation": "Evaluate whether this header is relevant to this application."
+  },
+  {
+    "type": "configuration_observation",
+    "title": "Header X-Content-Type-Options non observé",
+    "severity": "info",
+    "confidence": "high",
+    "evidence": "Header X-Content-Type-Options is absent from this response.",
+    "recommendation": "Evaluate whether this header is relevant to this application."
+  },
+  {
+    "type": "configuration_observation",
+    "title": "Header X-Frame-Options non observé",
+    "severity": "info",
+    "confidence": "high",
+    "evidence": "Header X-Frame-Options is absent from this response.",
+    "recommendation": "Evaluate whether this header is relevant to this application."
+  },
+  {
+    "type": "configuration_observation",
+    "title": "Header Referrer-Policy non observé",
+    "severity": "info",
+    "confidence": "high",
+    "evidence": "Header Referrer-Policy is absent from this response.",
+    "recommendation": "Evaluate whether this header is relevant to this application."
+  },
+  {
+    "type": "configuration_observation",
+    "title": "Header Permissions-Policy non observé",
+    "severity": "info",
+    "confidence": "high",
+    "evidence": "Header Permissions-Policy is absent from this response.",
+    "recommendation": "Evaluate whether this header is relevant to this application."
+  }
+]
+RESPONSE HEADERS:
+{
+  "Host": "0.0.0.0:8000",
+  "Date": "Mon, 28 Dec 2026 16:50:44 GMT",
+  "Connection": "close",
+  "Content-Type": "text/html; charset=UTF-8",
+  "Content-Length": "1927"
+}
+
+CRAWL ERRORS
+[]

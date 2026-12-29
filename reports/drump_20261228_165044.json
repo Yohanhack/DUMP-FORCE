@@ -1,0 +1,173 @@
+{
+  "tool": "DRUMP WEB INSPECTOR",
+  "version": "3.4",
+  "target": {
+    "url": "http://0.0.0.0:8000/",
+    "scheme": "http",
+    "host": "0.0.0.0",
+    "port": 8000,
+    "ips": [
+      "0.0.0.0"
+    ],
+    "network_scope": "local/private"
+  },
+  "tls": {
+    "status": "not_applicable",
+    "note": "HTTP connection without TLS."
+  },
+  "crawl": {
+    "pages_visited": 1,
+    "max_pages": 10,
+    "max_depth": 2,
+    "errors": [],
+    "pages": [
+      {
+        "url": "http://0.0.0.0:8000/index.html",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "bytes_read": 1927,
+        "body_truncated": false,
+        "title": "MBK - Connexion WiFi",
+        "meta": [
+          {
+            "name": "",
+            "content": ""
+          },
+          {
+            "name": "viewport",
+            "content": "width=device-width, initial-scale=1.0"
+          }
+        ],
+        "headers": {
+          "Host": "0.0.0.0:8000",
+          "Date": "Mon, 28 Dec 2026 16:50:44 GMT",
+          "Connection": "close",
+          "Content-Type": "text/html; charset=UTF-8",
+          "Content-Length": "1927"
+        },
+        "technologies": [],
+        "security_headers": [
+          {
+            "header": "Strict-Transport-Security",
+            "label": "HSTS",
+            "present": false
+          },
+          {
+            "header": "Content-Security-Policy",
+            "label": "CSP",
+            "present": false
+          },
+          {
+            "header": "X-Content-Type-Options",
+            "label": "MIME sniffing protection",
+            "present": false
+          },
+          {
+            "header": "X-Frame-Options",
+            "label": "Clickjacking protection",
+            "present": false
+          },
+          {
+            "header": "Referrer-Policy",
+            "label": "Referrer policy",
+            "present": false
+          },
+          {
+            "header": "Permissions-Policy",
+            "label": "Permissions policy",
+            "present": false
+          }
+        ],
+        "cookies": [],
+        "forms": [
+          {
+            "id": "",
+            "class": "",
+            "method": "POST",
+            "action": "index.php",
+            "enctype": "application/x-www-form-urlencoded",
+            "fields": [
+              {
+                "tag": "input",
+                "id": "",
+                "name": "code",
+                "type": "text",
+                "required": true,
+                "placeholder": "CODE TEMPS",
+                "maxlength": "",
+                "autocomplete": "off",
+                "pattern": ""
+              },
+              {
+                "tag": "button",
+                "id": "",
+                "name": "",
+                "type": "submit",
+                "required": false,
+                "placeholder": "",
+                "maxlength": "",
+                "autocomplete": "",
+                "pattern": ""
+              }
+            ],
+            "action_resolved": "http://0.0.0.0:8000/index.php"
+          }
+        ],
+        "links": [],
+        "scripts": [],
+        "stylesheets": [],
+        "images": [],
+        "route_hints": [],
+        "findings": [
+          {
+            "type": "configuration_observation",
+            "title": "Header Content-Security-Policy non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header Content-Security-Policy is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header X-Content-Type-Options non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header X-Content-Type-Options is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header X-Frame-Options non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header X-Frame-Options is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header Referrer-Policy non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header Referrer-Policy is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          },
+          {
+            "type": "configuration_observation",
+            "title": "Header Permissions-Policy non observé",
+            "severity": "info",
+            "confidence": "high",
+            "evidence": "Header Permissions-Policy is absent from this response.",
+            "recommendation": "Evaluate whether this header is relevant to this application."
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "pages": 1,
+    "forms": 1,
+    "scripts": 0,
+    "links": 0,
+    "findings": 5
+  }
+}
